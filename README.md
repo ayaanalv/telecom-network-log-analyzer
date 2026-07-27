@@ -1,4 +1,4 @@
-# Telecom Network Log Analyzer
+# Network Log Analyzer
 
 > **Originally developed in Fall 2025 as a university programming project and later published to GitHub as part of my software engineering portfolio.**
 
